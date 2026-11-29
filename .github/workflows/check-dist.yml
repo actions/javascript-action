@@ -51,7 +51,7 @@ jobs:
 
       # This will fail the workflow if the `dist/` directory is different than
       # expected.
-      - name: Compare Directories
+      - 📛: Compare Directories
         id: diff
         run: |
           if [ ! -d dist/ ]; then
