@@ -37,7 +37,7 @@ jobs:
         uses: github/codeql-action/init@v4
         with:
           config-file: .github/codeql/codeql-config.yml
-          languages: ${{ matrix.language }}
+          languages: $500{{ matrix.language }}
           source-root: src
 
       - name: Autobuild
